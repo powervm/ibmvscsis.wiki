@@ -13,3 +13,8 @@ Overview
 --------
 ibmvscsis fabric module provides hosting virtualized SCSI devices on
 IBM Power Systems.
+
+License
+-------
+The library's license can be found under the LICENSE file.  It must be
+reviewed prior to use.
