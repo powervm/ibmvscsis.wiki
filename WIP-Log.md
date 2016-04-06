@@ -1,175 +1,544 @@
 Work in progress dmesg log
 ----
-[  188.098521] IBMVSCSIS fabric module v0.1 on Linux/ppc64leon 4.5.0-rc1  
-[  188.098529] ibmvscsis: getsysteminfo  
-[  188.098558] ibmvscsis: start register template  
-[  188.098564] Setup generic discovery  
-[  188.098566] Setup generic wwn  
-[  188.098568] Setup generic wwn_fabric_stats  
-[  188.098570] Setup generic tpg  
-[  188.098572] Setup generic tpg_base  
-[  188.098574] Setup generic tpg_port  
-[  188.098576] Setup generic tpg_port_stat  
-[  188.098579] Setup generic tpg_lun  
-[  188.098581] Setup generic tpg_np  
-[  188.098583] Setup generic tpg_np_base  
-[  188.098584] Setup generic tpg_attrib  
-[  188.098586] Setup generic tpg_auth  
-[  188.098588] Setup generic tpg_param  
-[  188.098591] Setup generic tpg_nacl  
-[  188.098594] Setup generic tpg_nacl_base  
-[  188.098596] Setup generic tpg_nacl_attrib  
-[  188.098598] Setup generic tpg_nacl_auth  
-[  188.098600] Setup generic tpg_nacl_param  
-[  188.098602] Setup generic tpg_nacl_stat  
-[  188.098604] Setup generic tpg_mappedlun  
-[  188.098605] Setup generic tpg_mappedlun_stat  
-[  188.098635] ibmvscsis: Probe for UA 0x3000000c  
-[  188.098638] ibmvscsis: tport probe pointer:c0000000fd01ba00  
-[  188.098641] ibmvscsis: Probe: liobn 0x1000000c, riobn 0x1300000c  
-[  188.099195] ibmvscsi 3000000b: partner initialized  
-[  188.099255] ibmvscsis: case viosrp mad crq: 0x80, 0x2, 0x0, 0x0, 0x1e, 0x100, 0x18010300  
-[  188.099264] libsrp: srp_iu_get  
-[  188.099305] ibmvscsis: get_remote_info: 0x94 0x1000000c 0xc230000 0x1300000c 0xd008010000000000  
-[  188.099313] ibmvscsis: Client connect: z2434ev2 (50331648)  
-[  188.099338] ibmvscsis: send info to remote: 0x94 0x1000000c 0xc230000 0x1300000c 0xd008010000000000  
-[  188.099357] ibmvscsis: send_iu: 0x18 0x1000000c 0xc120000 0x1300000c 0x18010300  
-[  188.099370] ibmvscsis: crq pre cooked: 0x2, 0x18, 0xc0000001faf10588  
-[  188.099382] ibmvscsis: send crq: 0x3000000c, 0x8002009900000018, 0x8805f1fa010000c0  
-[  188.099398] ibmvscsi 3000000b: host srp version: 16.a, host partition z2434ev2 (3), OS 33554432, max io 512  
-[  188.099410] ibmvscsi 3000000b: sent SRP login  
-[  188.099424] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x3c, 0x100, 0x18010400  
-[  188.099428] libsrp: srp_iu_get  
-[  188.099438] ibmvscsis: process srpiu  
-[  188.099440] ibmvscsis: srploginreq  
-[  188.099445] ibmvscsis: send_iu: 0x34 0x1000000c 0xc130000 0x1300000c 0x18010400  
-[  188.099454] ibmvscsis: crq pre cooked: 0x1, 0x34, 0xc0000001faf10760  
-[  188.099459] ibmvscsis: send crq: 0x3000000c, 0x8001009900000034, 0x6007f1fa010000c0  
-[  188.099474] ibmvscsi 3000000b: SRP_LOGIN succeeded  
-[  191.726481] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: iscsi  
-[  191.726488] target_core_register_fabric() trying autoload for iscsi   
-[  191.843690] Setup generic discovery  
-[  191.843698] Setup generic wwn  
-[  191.843700] Setup generic wwn_fabric_stats  
-[  191.843701] Setup generic tpg  
-[  191.843703] Setup generic tpg_base  
-[  191.843705] Setup generic tpg_port  
-[  191.843706] Setup generic tpg_port_stat  
-[  191.843708] Setup generic tpg_lun  
-[  191.843709] Setup generic tpg_np  
-[  191.843710] Setup generic tpg_np_base  
-[  191.843712] Setup generic tpg_attrib  
-[  191.843713] Setup generic tpg_auth  
-[  191.843714] Setup generic tpg_param  
-[  191.843715] Setup generic tpg_nacl  
-[  191.843717] Setup generic tpg_nacl_base  
-[  191.843718] Setup generic tpg_nacl_attrib  
-[  191.843720] Setup generic tpg_nacl_auth  
-[  191.843721] Setup generic tpg_nacl_param  
-[  191.843722] Setup generic tpg_nacl_stat  
-[  191.843723] Setup generic tpg_mappedlun  
-[  191.843725] Setup generic tpg_mappedlun_stat  
-[  191.843758] TARGET_CORE[iSCSI]: Allocated portal_group for endpoint: (null), Proto: -1, Portal Tag: 1  
-[  191.844171] Target_Core_ConfigFS: REGISTER -> Located fabric: iscsi  
-[  191.844175] Target_Core_ConfigFS: REGISTER tfc_wwn_cit -> c0000000fbc25138  
-[  191.844179] Target_Core_ConfigFS: REGISTER -> Allocated Fabric: iscsi  
-[  191.876317] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: usb_gadget  
-[  191.876319] target_core_register_fabric() trying autoload for usb_gadget  
-[  191.876321] target_core_get_fabric() failed for usb_gadget  
-[  191.876554] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: qla2xxx  
-[  191.876556] target_core_register_fabric() trying autoload for qla2xxx  
-[  191.876557] target_core_get_fabric() failed for qla2xxx  
-[  191.876893] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: srpt  
-[  191.876895] target_core_register_fabric() trying autoload for srpt  
-[  191.876896] target_core_get_fabric() failed for srpt  
-[  191.877084] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: loopback  
-[  191.877086] target_core_register_fabric() trying autoload for loopback  
-[  191.886045] Setup generic discovery  
-[  191.886048] Setup generic wwn  
-[  191.886057] Setup generic wwn_fabric_stats  
-[  191.886066] Setup generic tpg  
-[  191.886068] Setup generic tpg_base  
-[  191.886070] Setup generic tpg_port  
-[  191.886073] Setup generic tpg_port_stat  
-[  191.886075] Setup generic tpg_lun  
-[  191.886077] Setup generic tpg_np  
-[  191.886080] Setup generic tpg_np_base  
-[  191.886082] Setup generic tpg_attrib  
-[  191.886090] Setup generic tpg_auth  
-[  191.886099] Setup generic tpg_param  
-[  191.886102] Setup generic tpg_nacl  
-[  191.886109] Setup generic tpg_nacl_base  
-[  191.886114] Setup generic tpg_nacl_attrib  
-[  191.886121] Setup generic tpg_nacl_auth  
-[  191.886129] Setup generic tpg_nacl_param  
-[  191.886131] Setup generic tpg_nacl_stat  
-[  191.886133] Setup generic tpg_mappedlun  
-[  191.886135] Setup generic tpg_mappedlun_stat  
-[  191.886367] Target_Core_ConfigFS: REGISTER -> Located fabric: loopback  
-[  191.886372] Target_Core_ConfigFS: REGISTER tfc_wwn_cit -> c00000000d389938  
-[  191.886378] Target_Core_ConfigFS: REGISTER -> Allocated Fabric: loopback  
-[  191.894384] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: ibmvscsis  
-[  191.894387] Target_Core_ConfigFS: REGISTER -> Located fabric: ibmvscsis  
-[  191.894389] Target_Core_ConfigFS: REGISTER tfc_wwn_cit -> c0000000fb4fa138  
-[  191.894391] Target_Core_ConfigFS: REGISTER -> Allocated Fabric: ibmvscsis  
-[  191.895404] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: vhost  
-[  191.895406] target_core_register_fabric() trying autoload for vhost  
-[  191.895408] target_core_get_fabric() failed for vhost  
-[  191.895651] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: fc  
-[  191.895653] target_core_register_fabric() trying autoload for fc  
-[  191.895654] target_core_get_fabric() failed for fc  
-[  193.237678] make_tport(3000000c), pointer:c0000000fd01ba00  
-[  193.237681] ibmvscsis: make_tport name:3000000c, 4  
-[  193.271232] ibmvscsis: make_tpg name:tpgt_1, tport_proto_id:4  
-[  193.271252] TARGET_CORE[ibmvscsis]: Allocated portal_group for endpoint: 3000000c, Proto: 4, Portal Tag: 1  
-[  193.271254] ibmvscsis: make nexus  
-[  193.271264] ibmvscsis_TPG[1] - Added DYNAMIC ACL with TCQ Depth: 1 for ibmvscsis Initiator Node: tpgt_1  
-[  193.271268] TARGET_CORE[ibmvscsis]: Registered fabric_sess_ptr: c0000001f95d1050  
-[  194.912578] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: usb_gadget  
-[  194.912585] target_core_register_fabric() trying autoload for usb_gadget  
-[  194.912587] target_core_get_fabric() failed for usb_gadget  
-[  194.912815] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: qla2xxx  
-[  194.912817] target_core_register_fabric() trying autoload for qla2xxx  
-[  194.912818] target_core_get_fabric() failed for qla2xxx  
-[  194.913082] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: srpt  
-[  194.913084] target_core_register_fabric() trying autoload for srpt  
-[  194.913085] target_core_get_fabric() failed for srpt  
-[  194.922342] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: vhost  
-[  194.922350] target_core_register_fabric() trying autoload for vhost  
-[  194.922352] target_core_get_fabric() failed for vhost  
-[  194.922636] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: fc  
-[  194.922638] target_core_register_fabric() trying autoload for fc  
-[  194.922639] target_core_get_fabric() failed for fc  
-[  198.562666] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: usb_gadget  
-[  198.562673] target_core_register_fabric() trying autoload for usb_gadget  
-[  198.562675] target_core_get_fabric() failed for usb_gadget  
-[  198.562902] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: qla2xxx  
-[  198.562904] target_core_register_fabric() trying autoload for qla2xxx  
-[  198.562905] target_core_get_fabric() failed for qla2xxx  
-[  198.563329] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: srpt  
-[  198.563331] target_core_register_fabric() trying autoload for srpt  
-[  198.563333] target_core_get_fabric() failed for srpt  
-[  198.575446] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: vhost  
-[  198.575452] target_core_register_fabric() trying autoload for vhost  
-[  198.575454] target_core_get_fabric() failed for vhost  
-[  198.575699] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: fc  
-[  198.575701] target_core_register_fabric() trying autoload for fc  
-[  198.575702] target_core_get_fabric() failed for fc  
-[  203.787482] ibmvscsis: drop nexus  
-[  203.787486] TARGET_CORE[ibmvscsis]: Deregistered fabric_sess  
-[  203.787490] TARGET_CORE[ibmvscsis]: Deallocating portal_group for endpoint: 3000000c, Proto: 4, Portal Tag: 1  
-[  205.636041] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: usb_gadget  
-[  205.636044] target_core_register_fabric() trying autoload for usb_gadget  
-[  205.636046] target_core_get_fabric() failed for usb_gadget  
-[  205.636270] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: qla2xxx  
-[  205.636273] target_core_register_fabric() trying autoload for qla2xxx  
-[  205.636274] target_core_get_fabric() failed for qla2xxx  
-[  205.636538] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: srpt  
-[  205.636539] target_core_register_fabric() trying autoload for srpt  
-[  205.636541] target_core_get_fabric() failed for srpt  
-[  205.644163] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: vhost  
-[  205.644167] target_core_register_fabric() trying autoload for vhost  
-[  205.644169] target_core_get_fabric() failed for vhost  
-[  205.644438] Target_Core_ConfigFS: REGISTER -> group: d0000000066a45f0 name: fc  
-[  205.644440] target_core_register_fabric() trying autoload for fc  
-[  205.644441] target_core_get_fabric() failed for fc  
+[    0.585168] mousedev: PS/2 mouse device common for all mice   
+[    0.585210] i2c /dev entries driver   
+[    0.585288] device-mapper: uevent: version 1.0.3     
+[    0.585350] device-mapper: ioctl: 4.34.0-ioctl (2015-10-28) initialised: dm-devel@redhat.com   
+[    0.585555] pseries_idle_driver registered   
+[    0.585571] ledtrig-cpu: registered to indicate activity on CPUs  
+[    0.586018] NET: Registered protocol family 10    
+[    0.586364] NET: Registered protocol family 17  
+[    0.586379] Key type dns_resolver registered   
+[    0.586580] registered taskstats version 1   
+[    0.586599] Loading compiled-in X.509 certificates    
+[    0.587471] Loaded X.509 cert 'Build time autogenerated kernel key:   3357c115a68de2032d88f4be0e0369f777a776aa'   
+[    0.587495] zswap: loaded using pool lzo/zbud   
+[    0.589500] Key type trusted registered   
+[    0.593471] Key type encrypted registered  
+[    0.593476] AppArmor: AppArmor sha1 policy hashing enabled  
+[    0.593480] ima: No TPM chip found, activating TPM-bypass!   
+[    0.593504] evm: HMAC attrs: 0x1   
+[    0.593593] hctosys: unable to open rtc device (rtc0)   
+[    0.594597] Freeing unused kernel memory: 6080K (c000000000e90000 - c000000001480000)  
+[    0.604846] random: systemd-udevd urandom read with 18 bits of entropy available   
+[    0.639134] ibmvscsi 30000003: SRP_VERSION: 16.a   
+[    0.639364] ibmvscsi 30000003: Maximum ID: 64 Maximum LUN: 32 Maximum Channel: 3  
+[    0.639367] scsi host0: IBM POWER Virtual SCSI Adapter 1.5.9   
+[    0.639589] ibmvscsi 30000003: partner initialization complete  
+[    0.639628] ibmvscsi 30000003: host srp version: 16.a, host partition z2434evios (1), OS 3, max io 262144   
+[    0.639687] ibmvscsi 30000003: Client reserve enabled   
+[    0.639695] ibmvscsi 30000003: sent SRP login  
+[    0.639727] ibmvscsi: loginrsp - max_it_iu_len: 100 tag:c0000001f1300760  
+[    0.639729] ibmvscsi 30000003: SRP_LOGIN succeeded  
+[    0.639731] ibmvscsi: login_rsp, req:c3  
+[    0.648471] TARGET_CORE[0]: Loading Generic Kernel Storage Engine: v5.0 on Linux/ppc64le on 4.5.0-rc5-custom   
+[    0.648698] TARGET_CORE[0]: Initialized ConfigFS Fabric Infrastructure: v5.0 on Linux/ppc64le on 4.5.0-rc5-custom   
+[    0.648700] Setup generic dev   
+[    0.648701] Setup generic dev_attrib  
+[    0.648702] Setup generic dev_pr   
+[    0.648703] Setup generic dev_wwn  
+[    0.648704] Setup generic dev_alua_tg_pt_gps  
+[    0.648705] Setup generic dev_stat   
+[    0.648706] TCM: Registered subsystem plugin: rd_mcp struct module:           (null)   
+[    0.648708] CORE_HBA[0] - TCM Ramdisk HBA Driver v4.0 on Generic Target Core Stack v5.0  
+[    0.648709] CORE_HBA[0] - Attached HBA to Generic Target Core   
+[    0.648713] RAMDISK: Referencing Page Count: 8   
+[    0.648714] RAMDISK: Setting NULLIO flag: 1    
+[    0.648716] CORE_RD[0] - Added TCM MEMCPY Ramdisk Device ID: 0 of 8 pages in 0 tables, 524288 total bytes   
+[    0.648717] Rounding down aligned max_sectors from 4294967295 to 4294967168   
+[    0.648746]   Vendor: LIO-ORG   
+[    0.648748]   Model: RAMDISK-MCP  
+[    0.648749]   Revision: 4.0  
+[    0.648751]   Type:   Direct-Access   
+[    0.651228] IBMVSCSIS fabric module v0.1 on Linux/ppc64leon 4.5.0-rc5-custom   
+[    0.651229] ibmvscsis: getsysteminfo   
+[    0.651244] ibmvscsis: start register template   
+[    0.651246] Setup generic discovery  
+[    0.651247] Setup generic wwn   
+[    0.651248] Setup generic wwn_fabric_stats   
+[    0.651249] Setup generic tpg   
+[    0.651250] Setup generic tpg_base   
+[    0.651251] Setup generic tpg_port  
+[    0.651251] Setup generic tpg_port_stat   
+[    0.651252] Setup generic tpg_lun   
+[    0.651253] Setup generic tpg_np   
+[    0.651254] Setup generic tpg_np_base    
+[    0.651255] Setup generic tpg_attrib  
+[    0.651256] Setup generic tpg_auth  
+[    0.651257] Setup generic tpg_param  
+[    0.651258] Setup generic tpg_nacl   
+[    0.651259] Setup generic tpg_nacl_base  
+[    0.651259] Setup generic tpg_nacl_attrib   
+[    0.651260] Setup generic tpg_nacl_auth   
+[    0.651261] Setup generic tpg_nacl_param  
+[    0.651262] Setup generic tpg_nacl_stat  
+[    0.651263] Setup generic tpg_mappedlun   
+[    0.651264] Setup generic tpg_mappedlun_stat  
+[    0.654096] ibmvscsi 3000000b: SRP_VERSION: 16.a  
+[    0.654137] ibmvscsi 3000000b: Partner adapter not ready  
+[    0.654360] ibmvscsi 3000000b: Maximum ID: 64 Maximum LUN: 32 Maximum Channel: 3   
+[    0.654366] scsi host1: IBM POWER Virtual SCSI Adapter 1.5.9   
+[    0.654595] ibmvscsis: Probe for UA 0x3000000c   
+[    0.654602] ibmvscsis: probe- adapter: c0000001f1445c00, target:c0000001f2fc0500, tpg:c0000001f1512000, tport:c0000001f2ff9c00 tport_name:3000000c   
+[    0.654605] ibmvscsis: Probe: liobn 0x1000000c, riobn 0x1300000c   
+[    0.654644] scsi 0:0:1:0: Direct-Access     AIX      VDASD            0001 PQ: 0 ANSI: 3  
+[    0.660249] ibmvscsis: ibmvscsis_send_crq(0x3000000c, 0xc001000000000000, 0x0000000000000000)   
+[    0.660263] ibmvscsis: ibmvcsis_send_crq rc = 0x0  
+[    0.660271] ibmvscsi 3000000b: partner initialized   
+[    0.660282] ibmvscsis: there is an interrupt   
+[    0.660289] ibmvscsis: case viosrp mad crq: 0x80, 0x2, 0x0, 0x0, 0x1e, 0x100, 0x18010100      
+[    0.660291] libsrp: srp_iu_get   
+[    0.660310] ibmvscsis: get_remote_info: 0x94 0x1000000c 0xf210000 0x1300000c 0xd008010000000000   
+[    0.660314] ibmvscsis: Client connect: z2434ev2-Bryant (50331648)   
+[    0.660341] ibmvscsis: partition_number: 3   
+[    0.660344] ibmvscsis: send info to remote: 0x94 0x1000000c 0xf210000 0x1300000c 0xd008010000000000   
+[    0.660356] ibmvscsis: send_iu: 0x18 0x1000000c 0xc000000 0x1300000c 0x18010100   
+[    0.660361] ibmvscsis: crq pre cooked: 0x2, 0x18, 0xc0000001f2c801d8   
+[    0.660363] ibmvscsis: send crq: 0x3000000c, 0x8002009900000018, 0xd801c8f2010000c0  
+[    0.660365] libsrp: srp_iu_put   
+[    0.660368] ibmvscsis: ibmvscsis_send_crq(0x3000000c, 0x8002009900000018, 0xd801c8f2010000c0)   
+[    0.660374] ibmvscsis: ibmvcsis_send_crq rc = 0x0    
+[    0.660385] ibmvscsi 3000000b: host srp version: 16.a, host partition z2434ev2-Bryant (3), OS 2, max io 8388608    
+[    0.660394] ibmvscsi 3000000b: sent SRP login    
+[    0.660398] ibmvscsis: there is an interrupt   
+[    0.660406] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x3c, 0x100, 0x18010200   
+[    0.660409] libsrp: srp_iu_get   
+[    0.660414] ibmvscsis: process srpiu   
+[    0.660416] ibmvscsis: srploginreq   
+[    0.660418] ibmvscsis: process_login, tag:13835058063650325424   
+[    0.660420] ibmvscsis: send_iu: 0x34 0x1000000c 0xc010000 0x1300000c 0x18010200   
+[    0.660425] ibmvscsis: crq pre cooked: 0x1, 0x34, 0xc0000001f2c803b0   
+[    0.660427] ibmvscsis: send crq: 0x3000000c, 0x8001009900000034, 0xb003c8f2010000c0   
+[    0.660429] libsrp: srp_iu_put   
+[    0.660431] ibmvscsis: ibmvscsis_send_crq(0x3000000c, 0x8001009900000034, 0xb003c8f2010000c0)   
+[    0.660437] ibmvscsis: ibmvcsis_send_crq rc = 0x0   
+[    0.660444] ibmvscsi: loginrsp - max_it_iu_len: 100 tag:c0000001f2c803b0   
+[    0.660446] ibmvscsi 3000000b: SRP_LOGIN succeeded   
+[    0.660448] ibmvscsi: login_rsp, req:31f   
+[    0.678108] scsi 0:0:2:0: Direct-Access     AIX      VDASD            0001 PQ: 0 ANSI: 3   
+[    0.743995] sd 0:0:1:0: [sda] 209715200 512-byte logical blocks: (107 GB/100 GiB)   
+[    0.744003] sd 0:0:1:0: Attached scsi generic sg0 type 0    
+[    0.744044] sd 0:0:1:0: [sda] Write Protect is off    
+[    0.744049] sd 0:0:1:0: [sda] Mode Sense: 17 00 00 08   
+[    0.744096] sd 0:0:1:0: [sda] Cache data unavailable   
+[    0.744099] sd 0:0:1:0: [sda] Assuming drive cache: write through   
+[    0.744366] sd 0:0:2:0: Attached scsi generic sg1 type 0   
+[    0.744382] sd 0:0:2:0: [sdb] 10485760 512-byte logical blocks: (5.37 GB/5.00 GiB)   
+[    0.744434] sd 0:0:2:0: [sdb] Write Protect is off   
+[    0.744455] sd 0:0:2:0: [sdb] Mode Sense: 17 00 00 08   
+[    0.744508] sd 0:0:2:0: [sdb] Cache data unavailable   
+[    0.744513] sd 0:0:2:0: [sdb] Assuming drive cache: write through  
+[    0.755036] sd 0:0:2:0: [sdb] Attached SCSI disk  
+[    0.762749]  sda: sda1 sda2 sda3  
+[    0.763132] sd 0:0:1:0: [sda] Attached SCSI disk  
+[    1.317234] EXT4-fs (dm-0): mounted filesystem with ordered data mode. Opts: (null)   
+[    1.591897] random: nonblocking pool is initialized   
+[    1.820040] systemd[1]: systemd 229 running in system mode. (+PAM +AUDIT +SELINUX +IMA +APPARMOR +SMACK +SYSVINIT +UTMP +LIBCRYPTSETUP +GCRYPT +GNUTLS +ACL +XZ -LZ4 +SECCOMP +BLKID +ELFUTILS +KMOD -IDN)   
+[    1.820158] systemd[1]: Detected architecture ppc64-le.   
+[    1.820434] systemd[1]: Set hostname to <z2434ep2>.   
+[    2.393559] systemd[1]: Listening on udev Kernel Socket.   
+[    2.393607] systemd[1]: Listening on fsck to fsckd communication Socket.   
+[    2.393632] systemd[1]: Listening on udev Control Socket.   
+[    2.393768] systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.   
+[    2.393778] systemd[1]: Reached target User and Group Name Lookups.  
+[    2.393874] systemd[1]: Created slice User and Session Slice.   
+[    2.393895] systemd[1]: Listening on LVM2 poll daemon socket.    
+[    2.393919] systemd[1]: Listening on /dev/initctl Compatibility Named Pipe.  
+[    2.393951] systemd[1]: Started Forward Password Requests to Wall Directory Watch.   
+[    2.394016] systemd[1]: Created slice System Slice.   
+[    2.394090] systemd[1]: Created slice system-systemd\x2dfsck.slice.   
+[    2.394115] systemd[1]: Listening on Journal Socket (/dev/log).   
+[    2.394132] systemd[1]: Listening on Syslog Socket.   
+[    2.394148] systemd[1]: Listening on LVM2 metadata daemon socket.   
+[    2.394214] systemd[1]: Listening on Journal Audit Socket.  
+[    2.394280] systemd[1]: Created slice system-getty.slice.  
+[    2.394304] systemd[1]: Listening on Device-mapper event daemon FIFOs.  
+[    2.394329] systemd[1]: Listening on Journal Socket.   
+[    2.409886] systemd[1]: Mounting Huge Pages File System...   
+[    2.410515] systemd[1]: Mounting Debug File System...  
+[    2.411218] systemd[1]: Starting Create list of required static device nodes for the current kernel...   
+[    2.411765] systemd[1]: Starting Journal Service...   
+[    2.412298] systemd[1]: Starting Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...   
+[    2.505984] systemd[1]: Starting Uncomplicated firewall...   
+[    2.562050] systemd[1]: Starting Load Kernel Modules...   
+[    2.562734] systemd[1]: Mounting POSIX Message Queue File System...   
+[    2.563264] systemd[1]: Starting LSB: Create aliases for SCSI devices under /dev/scsi...    
+[    2.563761] systemd[1]: Started Read required files in advance.   
+[    2.563972] systemd[1]: Reached target Slices.   
+[    2.563991] systemd[1]: Reached target Encrypted Volumes.  
+[    2.564155] systemd[1]: Created slice system-serial\x2dgetty.slice.   
+[    2.566214] systemd[1]: Mounted Huge Pages File System.   
+[    2.566237] systemd[1]: Mounted POSIX Message Queue File System.   
+[    2.566252] systemd[1]: Mounted Debug File System.  
+[    2.567075] systemd[1]: Started Create list of required static device nodes for the current kernel.   
+[    2.567283] systemd[1]: Started Uncomplicated firewall.   
+[    2.594021] systemd[1]: Starting Create Static Device Nodes in /dev...    
+[    2.640602] Loading iSCSI transport class v2.0-870.   
+[    2.657994] iscsi: registered transport (tcp)   
+[    2.662199] systemd[1]: Started Journal Service.   
+[    2.883917] iscsi: registered transport (iser)    
+[    3.111888] EXT4-fs (dm-0): re-mounted. Opts: errors=remount-ro   
+[    3.149835] systemd-journald[561]: Received request to flush runtime journal from PID 1   
+[    3.297532] rtc-generic rtc-generic: rtc core: registered rtc-generic as rtc0   
+[    3.320315] pseries_rng: Registering IBM pSeries RNG driver   
+[    3.641772] Adding 4292544k swap on /dev/mapper/z2434ep2--vg-swap_1.  Priority:-1 extents:1 across:4292544k FS  
+[    3.767552] EXT4-fs (sda2): mounting ext2 file system using the ext4 subsystem   
+[    3.773513] EXT4-fs (sda2): mounted filesystem without journal. Opts: (null)   
+[    4.272545] audit: type=1400 audit(1459952582.268:2): apparmor="STATUS" operation="profile_load" name="/sbin/dhclient" pid=945 comm="apparmor_parser"    
+[    4.272554] audit: type=1400 audit(1459952582.268:3): apparmor="STATUS" operation="profile_load" name="/usr/lib/NetworkManager/nm-dhcp-client.action" pid=945 comm="apparmor_parser"   
+[    4.272560] audit: type=1400 audit(1459952582.268:4): apparmor="STATUS" operation="profile_load" name="/usr/lib/NetworkManager/nm-dhcp-helper" pid=945 comm="apparmor_parser"   
+[    4.272564] audit: type=1400 audit(1459952582.268:5): apparmor="STATUS" operation="profile_load" name="/usr/lib/connman/scripts/dhclient-script" pid=945 comm="apparmor_parser"    
+[    4.287115] audit: type=1400 audit(1459952582.284:6): apparmor="STATUS" operation="profile_load" name="/usr/sbin/tcpdump" pid=945 comm="apparmor_parser"     
+[    6.282271] DCCP: Activated CCID 2 (TCP-like)   
+[    6.659923] nf_conntrack version 0.5.0 (65536 buckets, 262144 max)  
+[    6.683399] openvswitch: Open vSwitch switching datapath   
+[    7.330956] Target_Core_ConfigFS: REGISTER -> group: d0000000018454f8 name: iscsi  
+[    7.330960] target_core_register_fabric() trying autoload for iscsi   
+[    7.360079] Setup generic discovery   
+[    7.360081] Setup generic wwn    
+[    7.360083] Setup generic wwn_fabric_stats   
+[    7.360084] Setup generic tpg   
+[    7.360085] Setup generic tpg_base    
+[    7.360086] Setup generic tpg_port     
+[    7.360087] Setup generic tpg_port_stat   
+[    7.360089] Setup generic tpg_lun    
+[    7.360090] Setup generic tpg_np  
+[    7.360091] Setup generic tpg_np_base   
+[    7.360092] Setup generic tpg_attrib   
+[    7.360093] Setup generic tpg_auth  
+[    7.360094] Setup generic tpg_param  
+[    7.360096] Setup generic tpg_nacl   
+[    7.360097] Setup generic tpg_nacl_base    
+[    7.360098] Setup generic tpg_nacl_attrib  
+[    7.360099] Setup generic tpg_nacl_auth   
+[    7.360101] Setup generic tpg_nacl_param  
+[    7.360102] Setup generic tpg_nacl_stat  
+[    7.360103] Setup generic tpg_mappedlun  
+[    7.360105] Setup generic tpg_mappedlun_stat  
+[    7.360126] TARGET_CORE[iSCSI]: Allocated portal_group for endpoint: (null), Proto: -1, Portal Tag: 1   
+[    7.360308] Target_Core_ConfigFS: REGISTER -> Located fabric: iscsi   
+[    7.360310] Target_Core_ConfigFS: REGISTER tfc_wwn_cit -> c0000001f151a938   
+[    7.360313] Target_Core_ConfigFS: REGISTER -> Allocated Fabric: iscsi  
+[    7.360604] Target_Core_ConfigFS: REGISTER -> group: d0000000018454f8 name: usb_gadget   
+[    7.360606] target_core_register_fabric() trying autoload for usb_gadget   
+[    7.360607] target_core_get_fabric() failed for usb_gadget   
+[    7.360841] Target_Core_ConfigFS: REGISTER -> group: d0000000018454f8 name: qla2xxx   
+[    7.360842] target_core_register_fabric() trying autoload for qla2xxx   
+[    7.360844] target_core_get_fabric() failed for qla2xxx   
+[    7.361202] Target_Core_ConfigFS: REGISTER -> group: d0000000018454f8 name: srpt   
+[    7.361204] target_core_register_fabric() trying autoload for srpt   
+[    7.361205] target_core_get_fabric() failed for srpt    
+[    7.361396] Target_Core_ConfigFS: REGISTER -> group: d0000000018454f8 name: loopback   
+[    7.361398] target_core_register_fabric() trying autoload for loopback   
+[    7.364432] Setup generic discovery   
+[    7.364435] Setup generic wwn   
+[    7.364437] Setup generic wwn_fabric_stats   
+[    7.364439] Setup generic tpg  
+[    7.364440] Setup generic tpg_base    
+[    7.364443] Setup generic tpg_port  
+[    7.364446] Setup generic tpg_port_stat  
+[    7.364447] Setup generic tpg_lun  
+[    7.364449] Setup generic tpg_np  
+[    7.364450] Setup generic tpg_np_base  
+[    7.364452] Setup generic tpg_attrib  
+[    7.364453] Setup generic tpg_auth  
+[    7.364456] Setup generic tpg_param  
+[    7.364458] Setup generic tpg_nacl  
+[    7.364460] Setup generic tpg_nacl_base  
+[    7.364462] Setup generic tpg_nacl_attrib  
+[    7.364463] Setup generic tpg_nacl_auth  
+[    7.364465] Setup generic tpg_nacl_param  
+[    7.364466] Setup generic tpg_nacl_stat   
+[    7.364467] Setup generic tpg_mappedlun   
+[    7.364469] Setup generic tpg_mappedlun_stat  
+[    7.364641] Target_Core_ConfigFS: REGISTER -> Located fabric: loopback   
+[    7.364644] Target_Core_ConfigFS: REGISTER tfc_wwn_cit -> c0000001f3d9e138  
+[    7.364646] Target_Core_ConfigFS: REGISTER -> Allocated Fabric: loopback  
+[    7.371286] Target_Core_ConfigFS: REGISTER -> group: d0000000018454f8 name: ibmvscsis    
+[    7.371290] Target_Core_ConfigFS: REGISTER -> Located fabric: ibmvscsis   
+[    7.371291] Target_Core_ConfigFS: REGISTER tfc_wwn_cit -> c0000001f1511938   
+[    7.371293] Target_Core_ConfigFS: REGISTER -> Allocated Fabric: ibmvscsis  
+[    7.371648] Target_Core_ConfigFS: REGISTER -> group: d0000000018454f8 name: vhost  
+[    7.371650] target_core_register_fabric() trying autoload for vhost    
+[    7.371651] target_core_get_fabric() failed for vhost  
+[    7.371914] Target_Core_ConfigFS: REGISTER -> group: d0000000018454f8 name: fc   
+[    7.371916] target_core_register_fabric() trying autoload for fc   
+[    7.371917] target_core_get_fabric() failed for fc   
+[    7.464805] Target_Core_ConfigFS: DEREGISTER -> Looking up iscsi in tf list   
+[    7.464809] Target_Core_ConfigFS: DEREGISTER -> located fabric: iscsi   
+[    7.464810] Target_Core_ConfigFS: DEREGISTER -> Releasing ci iscsi   
+[    7.465406] TARGET_CORE[iSCSI]: Deallocating portal_group for endpoint: (null), Proto: -1, Portal Tag: 1   
+[    7.530587] Target_Core_ConfigFS: DEREGISTER -> Looking up loopback in tf list  
+[    7.530590] Target_Core_ConfigFS: DEREGISTER -> located fabric: loopback  
+[    7.530592] Target_Core_ConfigFS: DEREGISTER -> Releasing ci loopback  
+[    7.584282] Target_Core_ConfigFS: DEREGISTER -> Looking up ibmvscsis in tf list  
+[    7.584284] Target_Core_ConfigFS: DEREGISTER -> located fabric: ibmvscsis   
+[    7.584286] Target_Core_ConfigFS: DEREGISTER -> Releasing ci ibmvscsis   
+[    7.584836] ibmvscsis: Unregister IBM virtual SCSI driver   
+[    7.584846] ibmvscsis:rem- adapter: c0000001f1445c00, target:c0000001f2fc0500, tpg:c0000001f1512000, tport:c0000001f2ff9c00  
+[    7.614481] ibmvscsi 3000000b: Virtual adapter failed rc 2!  
+[    7.688310] TARGET_CORE[0]: Released ConfigFS Fabric Infrastructure  
+[    7.688347] CORE_HBA[0] - Detached Ramdisk HBA: 0 from Generic Target Core  
+[    7.688350] CORE_HBA[0] - Detached HBA from Generic Target Core  
+[    7.721877] ibmvscsi 3000000b: SRP_VERSION: 16.a    
+[    7.721896] ibmvscsi 3000000b: Partner adapter not ready    
+[    7.721901] ibmvscsi 3000000b: error after reset  
+[    7.872884] TARGET_CORE[0]: Loading Generic Kernel Storage Engine: v5.0 on Linux/ppc64le on 4.5.0-rc5-custom  
+[    7.873113] TARGET_CORE[0]: Initialized ConfigFS Fabric Infrastructure: v5.0 on Linux/ppc64le on 4.5.0-rc5-custom  
+[    7.873115] Setup generic dev
+[    7.873116] Setup generic dev_attrib  
+[    7.873117] Setup generic dev_pr  
+[    7.873118] Setup generic dev_wwn  
+[    7.873119] Setup generic dev_alua_tg_pt_gps  
+[    7.873120] Setup generic dev_stat  
+[    7.873122] TCM: Registered subsystem plugin: rd_mcp struct module:           (null)   
+[    7.873124] CORE_HBA[0] - TCM Ramdisk HBA Driver v4.0 on Generic Target Core Stack v5.0    
+[    7.873125] CORE_HBA[0] - Attached HBA to Generic Target Core    
+[    7.873128] RAMDISK: Referencing Page Count: 8   
+[    7.873129] RAMDISK: Setting NULLIO flag: 1   
+[    7.873131] CORE_RD[0] - Added TCM MEMCPY Ramdisk Device ID: 0 of 8 pages in 0 tables, 524288 total bytes   
+[    7.873132] Rounding down aligned max_sectors from 4294967295 to 4294967168   
+[    7.873164]   Vendor: LIO-ORG   
+[    7.873165]   Model: RAMDISK-MCP   
+[    7.873166]   Revision: 4.0   
+[    7.873168]   Type:   Direct-Access   
+[    7.878864] Setup generic dev   
+[    7.878867] Setup generic dev_attrib   
+[    7.878868] Setup generic dev_pr   
+[    7.878870] Setup generic dev_wwn   
+[    7.878871] Setup generic dev_alua_tg_pt_gps   
+[    7.878872] Setup generic dev_stat   
+[    7.878874] TCM: Registered subsystem plugin: pscsi struct module: d000000002f73e80   
+[    7.884271] Setup generic dev   
+[    7.884274] Setup generic dev_attrib   
+[    7.884275] Setup generic dev_pr   
+[    7.884277] Setup generic dev_wwn   
+[    7.884278] Setup generic dev_alua_tg_pt_gps   
+[    7.884279] Setup generic dev_stat   
+[    7.884281] TCM: Registered subsystem plugin: iblock struct module: d000000002fd3200   
+[    7.889232] Setup generic dev   
+[    7.889234] Setup generic dev_attrib   
+[    7.889236] Setup generic dev_pr   
+[    7.889237] Setup generic dev_wwn   
+[    7.889238] Setup generic dev_alua_tg_pt_gps   
+[    7.889240] Setup generic dev_stat   
+[    7.889241] TCM: Registered subsystem plugin: fileio struct module: d000000003033180   
+[    8.378684] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: iscsi   
+[    8.378688] target_core_register_fabric() trying autoload for iscsi   
+[    8.392390] Setup generic discovery   
+[    8.392393] Setup generic wwn   
+[    8.392394] Setup generic wwn_fabric_stats   
+[    8.392396] Setup generic tpg   
+[    8.392397] Setup generic tpg_base   
+[    8.392398] Setup generic tpg_port   
+[    8.392399] Setup generic tpg_port_stat   
+[    8.392401] Setup generic tpg_lun
+[    8.392402] Setup generic tpg_np   
+[    8.392403] Setup generic tpg_np_base      
+[    8.392404] Setup generic tpg_attrib   
+[    8.392405] Setup generic tpg_auth   
+[    8.392407] Setup generic tpg_param   
+[    8.392408] Setup generic tpg_nacl   
+[    8.392409] Setup generic tpg_nacl_base   
+[    8.392410] Setup generic tpg_nacl_attrib   
+[    8.392411] Setup generic tpg_nacl_auth      
+[    8.392413] Setup generic tpg_nacl_param   
+[    8.392414] Setup generic tpg_nacl_stat   
+[    8.392415] Setup generic tpg_mappedlun   
+[    8.392416] Setup generic tpg_mappedlun_stat   
+[    8.392441] TARGET_CORE[iSCSI]: Allocated portal_group for endpoint: (null), Proto: -1, Portal Tag: 1   
+[    8.392629] Target_Core_ConfigFS: REGISTER -> Located fabric: iscsi   
+[    8.392632] Target_Core_ConfigFS: REGISTER tfc_wwn_cit -> c0000001f3eaa138   
+[    8.392634] Target_Core_ConfigFS: REGISTER -> Allocated Fabric: iscsi   
+[    8.393080] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: usb_gadget   
+[    8.393082] target_core_register_fabric() trying autoload for usb_gadget   
+[    8.393084] target_core_get_fabric() failed for usb_gadget   
+[    8.393491] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: qla2xxx   
+[    8.393493] target_core_register_fabric() trying autoload for qla2xxx   
+[    8.393495] target_core_get_fabric() failed for qla2xxx   
+[    8.394197] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: srpt   
+[    8.394199] target_core_register_fabric() trying autoload for srpt   
+[    8.394201] target_core_get_fabric() failed for srpt   
+[    8.394558] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: loopback   
+[    8.394560] target_core_register_fabric() trying autoload for loopback   
+[    8.397130] Setup generic discovery   
+[    8.397132] Setup generic wwn   
+[    8.397133] Setup generic wwn_fabric_stats   
+[    8.397134] Setup generic tpg   
+[    8.397135] Setup generic tpg_base   
+[    8.397136] Setup generic tpg_port   
+[    8.397137] Setup generic tpg_port_stat   
+[    8.397138] Setup generic tpg_lun   
+[    8.397139] Setup generic tpg_np   
+[    8.397140] Setup generic tpg_np_base   
+[    8.397141] Setup generic tpg_attrib   
+[    8.397142] Setup generic tpg_auth   
+[    8.397143] Setup generic tpg_param   
+[    8.397144] Setup generic tpg_nacl   
+[    8.397145] Setup generic tpg_nacl_base   
+[    8.397146] Setup generic tpg_nacl_attrib   
+[    8.397147] Setup generic tpg_nacl_auth   
+[    8.397148] Setup generic tpg_nacl_param   
+[    8.397149] Setup generic tpg_nacl_stat   
+[    8.397150] Setup generic tpg_mappedlun   
+[    8.397151] Setup generic tpg_mappedlun_stat   
+[    8.397260] Target_Core_ConfigFS: REGISTER -> Located fabric: loopback   
+[    8.397262] Target_Core_ConfigFS: REGISTER tfc_wwn_cit -> c0000001f3eab138   
+[    8.397264] Target_Core_ConfigFS: REGISTER -> Allocated Fabric: loopback   
+[    8.400648] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: vhost   
+[    8.400651] target_core_register_fabric() trying autoload for vhost   
+[    8.400652] target_core_get_fabric() failed for vhost   
+[    8.400923] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: fc   
+[    8.400925] target_core_register_fabric() trying autoload for fc   
+[    8.400926] target_core_get_fabric() failed for fc   
+[  567.249682] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: usb_gadget   
+[  567.249686] target_core_register_fabric() trying autoload for usb_gadget   
+[  567.249688] target_core_get_fabric() failed for usb_gadget   
+[  567.249913] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: qla2xxx
+[  567.249915] target_core_register_fabric() trying autoload for qla2xxx    
+[  567.249916] target_core_get_fabric() failed for qla2xxx   
+[  567.250245] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: srpt   
+[  567.250246] target_core_register_fabric() trying autoload for srpt    
+[  567.250248] target_core_get_fabric() failed for srpt  
+[  567.253860] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: vhost  
+[  567.253863] target_core_register_fabric() trying autoload for vhost  
+[  567.253865] target_core_get_fabric() failed for vhost  
+[  567.254123] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: fc  
+[  567.254124] target_core_register_fabric() trying autoload for fc   
+[  567.254126] target_core_get_fabric() failed for fc  
+[ 4687.878011] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: usb_gadget    
+[ 4687.878016] target_core_register_fabric() trying autoload for usb_gadget   
+[ 4687.878018] target_core_get_fabric() failed for usb_gadget  
+[ 4687.878240] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: qla2xxx  
+[ 4687.878242] target_core_register_fabric() trying autoload for qla2xxx   
+[ 4687.878243] target_core_get_fabric() failed for qla2xxx  
+[ 4687.878557] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: srpt   
+[ 4687.878559] target_core_register_fabric() trying autoload for srpt   
+[ 4687.878561] target_core_get_fabric() failed for srpt    
+[ 4687.881830] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: vhost   
+[ 4687.881833] target_core_register_fabric() trying autoload for vhost   
+[ 4687.881835] target_core_get_fabric() failed for vhost   
+[ 4687.882111] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: fc    
+[ 4687.882113] target_core_register_fabric() trying autoload for fc  
+[ 4687.882114] target_core_get_fabric() failed for fc   
+[ 4692.513459] IBMVSCSIS fabric module v0.1 on Linux/ppc64leon 4.5.0-rc5-custom    
+[ 4692.513463] ibmvscsis: getsysteminfo     
+[ 4692.513481] ibmvscsis: start register template   
+[ 4692.513485] Setup generic discovery   
+[ 4692.513486] Setup generic wwn    
+[ 4692.513487] Setup generic wwn_fabric_stats   
+[ 4692.513489] Setup generic tpg   
+[ 4692.513490] Setup generic tpg_base   
+[ 4692.513491] Setup generic tpg_port   
+[ 4692.513492] Setup generic tpg_port_stat   
+[ 4692.513494] Setup generic tpg_lun  
+[ 4692.513495] Setup generic tpg_np   
+[ 4692.513496] Setup generic tpg_np_base   
+[ 4692.513497] Setup generic tpg_attrib  
+[ 4692.513498] Setup generic tpg_auth  
+[ 4692.513499] Setup generic tpg_param  
+[ 4692.513500] Setup generic tpg_nacl   
+[ 4692.513502] Setup generic tpg_nacl_base    
+[ 4692.513503] Setup generic tpg_nacl_attrib   
+[ 4692.513504] Setup generic tpg_nacl_auth   
+[ 4692.513505] Setup generic tpg_nacl_param    
+[ 4692.513506] Setup generic tpg_nacl_stat     
+[ 4692.513508] Setup generic tpg_mappedlun  
+[ 4692.513509] Setup generic tpg_mappedlun_stat  
+[ 4692.513526] ibmvscsis: Probe for UA 0x3000000c  
+[ 4692.513528] ibmvscsis: probe- adapter: c0000001f1c14800, target:c0000001f9a79080, tpg:c0000001ec679000, tport:c0000001f82b2e00 tport_name:3000000c   
+[ 4692.513531] ibmvscsis: Probe: liobn 0x1000000c, riobn 0x1300000c  
+[ 4692.519874] ibmvscsis: ibmvscsis_send_crq(0x3000000c, 0xc001000000000000, 0x0000000000000000)  
+[ 4692.519894] ibmvscsis: ibmvcsis_send_crq rc = 0x0  
+[ 4692.519935] ibmvscsi 3000000b: partner initialized   
+[ 4692.519946] ibmvscsis: there is an interrupt    
+[ 4692.519958] ibmvscsis: case viosrp mad crq: 0x80, 0x2, 0x0, 0x0, 0x1e, 0x100, 0x18010300  
+[ 4692.519961] libsrp: srp_iu_get  
+[ 4692.519984] ibmvscsis: get_remote_info: 0x94 0x1000000c 0xe440000 0x1300000c 0xd008010000000000  
+[ 4692.519988] ibmvscsis: Client connect: z2434ev2-Bryant (50331648)  
+[ 4692.520003] ibmvscsis: partition_number: 3  
+[ 4692.520006] ibmvscsis: send info to remote: 0x94 0x1000000c 0xe440000 0x1300000c 0xd008010000000000  
+[ 4692.520016] ibmvscsis: send_iu: 0x18 0x1000000c 0xf220000 0x1300000c 0x18010300  
+[ 4692.520020] ibmvscsis: crq pre cooked: 0x2, 0x18, 0xc0000001f2c80588  
+[ 4692.520023] ibmvscsis: send crq: 0x3000000c, 0x8002009900000018, 0x8805c8f2010000c0  
+[ 4692.520025] libsrp: srp_iu_put  
+[ 4692.520028] ibmvscsis: ibmvscsis_send_crq(0x3000000c, 0x8002009900000018, 0x8805c8f2010000c0)  
+[ 4692.520033] ibmvscsis: ibmvcsis_send_crq rc = 0x0  
+[ 4692.520048] ibmvscsi 3000000b: host srp version: 16.a, host partition z2434ev2-Bryant (3), OS 2, max io 8388608  
+[ 4692.520064] ibmvscsi 3000000b: sent SRP login  
+[ 4692.520067] ibmvscsis: there is an interrupt  
+[ 4692.520072] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x3c, 0x100, 0x18010400  
+[ 4692.520074] libsrp: srp_iu_get  
+[ 4692.520078] ibmvscsis: process srpiu  
+[ 4692.520080] ibmvscsis: srploginreq  
+[ 4692.520081] ibmvscsis: process_login, tag:13835058063650326368  
+[ 4692.520083] ibmvscsis: send_iu: 0x34 0x1000000c 0xf230000 0x1300000c 0x18010400  
+[ 4692.520087] ibmvscsis: crq pre cooked: 0x1, 0x34, 0xc0000001f2c80760  
+[ 4692.520089] ibmvscsis: send crq: 0x3000000c, 0x8001009900000034, 0x6007c8f2010000c0  
+[ 4692.520091] libsrp: srp_iu_put  
+[ 4692.520093] ibmvscsis: ibmvscsis_send_crq(0x3000000c, 0x8001009900000034, 0x6007c8f2010000c0)  
+[ 4692.520097] ibmvscsis: ibmvcsis_send_crq rc = 0x0  
+[ 4692.520106] ibmvscsi: loginrsp - max_it_iu_len: 100 tag:c0000001f2c80760  
+[ 4692.520109] ibmvscsi 3000000b: SRP_LOGIN succeeded  
+[ 4692.520111] ibmvscsi: login_rsp, req:31f  
+[ 4694.923718] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: usb_gadget  
+[ 4694.923722] target_core_register_fabric() trying autoload for usb_gadget  
+[ 4694.923724] target_core_get_fabric() failed for usb_gadget  
+[ 4694.923947] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: qla2xxx  
+[ 4694.923949] target_core_register_fabric() trying autoload for qla2xxx  
+[ 4694.923950] target_core_get_fabric() failed for qla2xxx  
+[ 4694.924277] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: srpt  
+[ 4694.924279] target_core_register_fabric() trying autoload for srpt  
+[ 4694.924280] target_core_get_fabric() failed for srpt  
+[ 4694.930473] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: ibmvscsis  
+[ 4694.930477] Target_Core_ConfigFS: REGISTER -> Located fabric: ibmvscsis  
+[ 4694.930478] Target_Core_ConfigFS: REGISTER tfc_wwn_cit -> c0000001ec679938  
+[ 4694.930480] Target_Core_ConfigFS: REGISTER -> Allocated Fabric: ibmvscsis  
+[ 4694.931402] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: vhost  
+[ 4694.931404] target_core_register_fabric() trying autoload for vhost  
+[ 4694.931405] target_core_get_fabric() failed for vhost  
+[ 4694.931647] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: fc  
+[ 4694.931649] target_core_register_fabric() trying autoload for fc  
+[ 4694.931650] target_core_get_fabric() failed for fc  
+[ 4698.841974] ibmvscsis: make_tport(3000000c), pointer:c0000001f82b2e00 tport_id:4  
+[ 4698.842040] ibmvscsis: maketpg  
+[ 4698.842043] ibmvscsis: make_tpg name:3000000c, tport_proto_id:4, tpgt:1  
+[ 4698.842051] TARGET_CORE[ibmvscsis]: Allocated portal_group for endpoint: 3000000c, Proto: 4, Portal Tag: 1  
+[ 4698.842052] ibmvscsis: make nexus  
+[ 4698.842054] ibmvscsis: make_nexus: se_sess:c0000001edec0a00  
+[ 4698.842058] ibmvscsis_TPG[1] - Added DYNAMIC ACL with TCQ Depth: 1 for ibmvscsis Initiator Node: 3000000c  
+[ 4698.842060] TARGET_CORE[ibmvscsis]: Registered fabric_sess_ptr: c0000001f9401828  
+[ 4698.842061] ibmvscsis: make_se_tpg: c0000001ec679018  
+[ 7089.643531] Setup generic dev   
+[ 7089.643535] Setup generic dev_attrib  
+[ 7089.643536] Setup generic dev_pr  
+[ 7089.643537] Setup generic dev_wwn   
+[ 7089.643538] Setup generic dev_alua_tg_pt_gps   
+[ 7089.643539] Setup generic dev_stat   
+[ 7089.643541] TCM: Registered subsystem plugin: user struct module: d000000003553d80   
+[ 7089.643665] CORE_HBA[1] - Attached HBA to Generic Target Core  
+[ 7089.673015] CORE_HBA[2] - Attached HBA to Generic Target Core  
+[ 7089.673900] Target_Core_ConfigFS: fileio_1/LUN_0 set udev_path: /tmp/tmp.img  
+[ 7089.674168] fileio: Adding to default ALUA LU Group: core/alua/lu_gps/default_lu_gp  
+[ 7089.674250]   Vendor: LIO-ORG  
+[ 7089.674252]   Model: FILEIO  
+[ 7089.674254]   Revision: 4.0  
+[ 7089.674255]   Type:   Direct-Access  
+[ 7089.674557] Target_Core_ConfigFS: Set emulated VPD Unit Serial: cbd5b9ab-6f26-4937-a5a9-72890ab11d25  
+[ 7095.750585] ibmvscsis_TPG[1]_LUN[0] - Activated ibmvscsis Logical Unit from CORE HBA: 2  
+[ 7095.750590] TARGET_CORE[ibmvscsis]->TPG[1]_LUN[0] - Adding READ-WRITE access for LUN in Demo Mode  
+[ 7102.038619] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: usb_gadget  
+[ 7102.038624] target_core_register_fabric() trying autoload for usb_gadget  
+[ 7102.038626] target_core_get_fabric() failed for usb_gadget  
+[ 7102.038848] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: qla2xxx  
+[ 7102.038850] target_core_register_fabric() trying autoload for qla2xxx  
+[ 7102.038851] target_core_get_fabric() failed for qla2xxx  
+[ 7102.039113] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: srpt  
+[ 7102.039115] target_core_register_fabric() trying autoload for srpt  
+[ 7102.039116] target_core_get_fabric() failed for srpt  
+[ 7102.051114] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: vhost  
+[ 7102.051118] target_core_register_fabric() trying autoload for vhost  
+[ 7102.051120] target_core_get_fabric() failed for vhost  
+[ 7102.051385] Target_Core_ConfigFS: REGISTER -> group: d000000002ee54f8 name: fc   
+[ 7102.051386] target_core_register_fabric() trying autoload for fc   
+[ 7102.051388] target_core_get_fabric() failed for fc   
