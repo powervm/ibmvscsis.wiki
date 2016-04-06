@@ -6,7 +6,7 @@ Configuration files for targetcli
     #
        
     # The ibmvscsis fabric module features set.
-    features = tpgts
+    features = none
 
     # Obviously, this module uses IQN strings as WWNs.
     wwn_from_cmds = "cat /sys/module/ibmvscsis/drivers/vio\:ibmvscsis/3000000c/devspec"
@@ -21,7 +21,7 @@ Configuration files for targetcli
 /var/target/policy/fabric_ibmvscsis.lio
 
     fabric ibmvscsis {
-        target %str tpgt %int {
+        target %str {
             lun %int backend %backend
         }
     }
