@@ -380,57 +380,99 @@ Work in progress dmesg log
 [  202.479018] target_core_get_fabric() failed for vhost   
 [  202.479375] Target_Core_ConfigFS: REGISTER -> group: d000000002e754f8 name: fc   
 [  202.479377] target_core_register_fabric() trying autoload for fc   
-[  202.479379] target_core_get_fabric() failed for fc   
-[  210.030068] ibmvscsis: there is an interrupt   
-[  210.030079] ibmvscsis: ibmvscsis_send_crq(0x3000000e, 0xc002000000000000, 0x0000000000000000)   
-[  210.030086] ibmvscsis: ibmvcsis_send_crq rc = 0x0   
-[  210.032079] ibmvscsis: there is an interrupt   
-[  210.032087] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x0, 0x40, 0x1e000   
-[  210.032089] libsrp: srp_iu_get   
-[  210.032099] ibmvscsis: process srpiu   
-[  210.032100] ibmvscsis: srploginreq   
-[  210.032102] ibmvscsis: make nexus   
-[  210.032104] ibmvscsis: make_nexus: se_sess:c0000001f7a80f00, tpg(c00000000c08f000)   
-[  210.032107] ibmvsciss: initiator name:(null), se_tpg:          (null)   
-[  210.032114] TARGET_CORE[ibmvscsis]->TPG[1]_LUN[0] - Adding READ-WRITE access for LUN in Demo Mode   
-[  210.032120] ibmvscsis_TPG[1] - Added DYNAMIC ACL with TCQ Depth: 1 for ibmvscsis Initiator Node: 3000000e   
-[  210.032123] TARGET_CORE[ibmvscsis]: Registered fabric_sess_ptr: c00000000c08f000   
-[  210.032125] ibmvscsis: process_login, tag:3314649325744685056   
-[  210.032128] ibmvscsis: send_iu: 0x34 0x1000000e 0xf210000 0x1300000e 0x1e000   
-[  210.032133] ibmvscsis: crq pre cooked: 0x1, 0x34, 0x2e00000000000000   
-[  210.032135] ibmvscsis: send crq: 0x3000000e, 0x8001009900000034, 0x2e   
-[  210.032137] libsrp: srp_iu_put   
-[  210.032139] ibmvscsis: ibmvscsis_send_crq(0x3000000e, 0x8001009900000034, 0x000000000000002e)   
-[  210.032143] ibmvscsis: ibmvcsis_send_crq rc = 0x0   
-[  211.404823] ibmvscsis: there is an interrupt   
-[  211.404830] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x0, 0x40, 0x1e000   
-[  211.404833] libsrp: srp_iu_get   
-[  211.404838] ibmvscsis: process srpiu   
-[  211.404839] ibmvscsis: srpcmd   
-[  211.404842] ibmvscsis: process_srp_iu, iu_entry: c0000000fba80000   
-[  211.404843] ibmvscsis: ibmvscsis_queuecommand   
-[  211.404847] ibmvscsis: report_luns   
-[  211.404853] libsrp: srp transfer data   
-[  211.404862] ibmvscsis: send_iu: 0x36 0x1000000e 0xf220000 0x1300000e 0x1e000   
-[  211.404866] ibmvscsis: crq pre cooked: 0x1, 0x36, 0x2f00000000000000   
-[  211.404868] ibmvscsis: send crq: 0x3000000e, 0x8001009900000036, 0x2f   
-[  211.404869] libsrp: srp_iu_put   
-[  211.404872] ibmvscsis: ibmvscsis_send_crq(0x3000000e, 0x8001009900000036, 0x000000000000002f)   
-[  211.404876] ibmvscsis: ibmvcsis_send_crq rc = 0x0   
-[  211.404878] libsrp: srp_iu_put   
-[  211.407119] ibmvscsis: there is an interrupt   
-[  211.407127] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x0, 0x40, 0x1e000   
-[  211.407129] libsrp: srp_iu_get   
-[  211.407134] ibmvscsis: process srpiu   
-[  211.407135] ibmvscsis: srpcmd   
-[  211.407137] ibmvscsis: process_srp_iu, iu_entry: c0000001f1d10000   
-[  211.407139] ibmvscsis: ibmvscsis_queuecommand    
-[  211.407141] ibmvscsis: inquiry  
-[  211.407146] libsrp: srp transfer data   
-[  211.407154] ibmvscsis: send_iu: 0x36 0x1000000e 0xf230000 0x1300000e 0x1e000  
-[  211.407158] ibmvscsis: crq pre cooked: 0x1, 0x36, 0x3000000000000000   
-[  211.407160] ibmvscsis: send crq: 0x3000000e, 0x8001009900000036, 0x30   
-[  211.407162] libsrp: srp_iu_put   
-[  211.407165] ibmvscsis: ibmvscsis_send_crq(0x3000000e, 0x8001009900000036, 0x0000000000000030)   
-[  211.407169] ibmvscsis: ibmvcsis_send_crq rc = 0x0   
-[  211.407170] libsrp: srp_iu_put  
+[  202.479379] target_core_get_fabric() failed for fc      
+[   54.332258] ibmvscsis: there is an interrupt     
+[   54.332275] ibmvscsis: ibmvscsis_send_crq(0x3000000e, 0xc002000000000000, 0x0000000000000000)   
+[   54.332287] ibmvscsis: ibmvcsis_send_crq rc = 0x0     
+[   54.332292] ibmvscsis: entering handle_cmd_queue   
+[   54.334270] ibmvscsis: there is an interrupt    
+[   54.334277] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x0, 0x40, 0x1000    
+[   54.334279] libsrp: srp_iu_get     
+[   54.334288] ibmvscsis: process srpiu   
+[   54.334289] ibmvscsis: srploginreq    
+[   54.334290] ibmvscsis: make nexus    
+[   54.334292] ibmvscsis: make_nexus: se_sess:c0000001ed900f00, tport(c0000001f9d5c3e8)   
+[   54.334294] ibmvsciss: initiator name:(null), se_tpg:          (null)   
+[   54.334299] TARGET_CORE[ibmvscsis]->TPG[0]_LUN[0] - Adding READ-WRITE access for LUN in Demo Mode   
+[   54.334303] ibmvscsis_TPG[0] - Added DYNAMIC ACL with TCQ Depth: 1 for ibmvscsis Initiator Node: 3000000e    
+[   54.334304] TARGET_CORE[ibmvscsis]: Registered fabric_sess_ptr: c0000001f9d5c3e8    
+[   54.334306] ibmvscsis: process_login, tag:72057594037927936    
+[   54.334308] ibmvscsis: send_iu: 0x34 0x1000000e 0xf210000 0x1300000e 0x1000    
+[   54.334311] ibmvscsis: crq pre cooked: 0x1, 0x34, 0x100000000000000   
+[   54.334312] ibmvscsis: send crq: 0x3000000e, 0x8001009900000034, 0x1   
+[   54.334313] libsrp: srp_iu_put   
+[   54.334315] ibmvscsis: ibmvscsis_send_crq(0x3000000e, 0x8001009900000034, 0x0000000000000001)    
+[   54.334318] ibmvscsis: ibmvcsis_send_crq rc = 0x0    
+[   54.334320] ibmvscsis: entering handle_cmd_queue    
+[   55.466846] ibmvscsis: there is an interrupt    
+[   55.466859] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x0, 0x40, 0x1000    
+[   55.466864] libsrp: srp_iu_get     
+[   55.466871] ibmvscsis: process srpiu    
+[   55.466873] ibmvscsis: srpcmd   
+[   55.466876] ibmvscsis: process_srp_iu, iu_entry: c0000000fcc10000   
+[   55.466883] ibmvscsis: entering handle_cmd_queue   
+[   55.466885] ibmvscsis: iueflag: 0     
+[   55.466887] ibmvscsis: ibmvscsis_queuecommand   
+[   55.466889] ibmvscsis: report_luns   
+[   55.466897] libsrp: srp transfer data   
+[   55.466918] ibmvscsis: send_iu: 0x36 0x1000000e 0xf220000 0x1300000e 0x1000   
+[   55.466927] ibmvscsis: crq pre cooked: 0x1, 0x36, 0x200000000000000    
+[   55.466931] ibmvscsis: send crq: 0x3000000e, 0x8001009900000036, 0x2    
+[   55.466939] libsrp: srp_iu_put    
+[   55.466943] ibmvscsis: ibmvscsis_send_crq(0x3000000e, 0x8001009900000036, 0x0000000000000002)    
+[   55.466951] ibmvscsis: ibmvcsis_send_crq rc = 0x0   
+[   55.466958] libsrp: srp_iu_put  
+[   55.469084] ibmvscsis: there is an interrupt   
+[   55.469097] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x0, 0x40, 0x1000   
+[   55.469100] libsrp: srp_iu_get    
+[   55.469107] ibmvscsis: process srpiu   
+[   55.469109] ibmvscsis: srpcmd   
+[   55.469114] ibmvscsis: process_srp_iu, iu_entry: c0000000fcb70000      
+[   55.469118] ibmvscsis: entering handle_cmd_queue     
+[   55.469120] ibmvscsis: iueflag: 0     
+[   55.469122] ibmvscsis: ibmvscsis_queuecommand  
+[   55.469128] ibmvscsis: inquiry   
+[   55.469140] ibmvscsis: inquiry, unpacked_lun:0   
+[   55.469144] ibmvscsis: inquiry, se_lun:0 unpacked_lun:0   
+[   55.469147] ibmvscsis: found lun   
+[   55.469149] libsrp: srp transfer data   
+[   55.469163] ibmvscsis: send_iu: 0x36 0x1000000e 0xf230000 0x1300000e 0x1000   
+[   55.469176] ibmvscsis: crq pre cooked: 0x1, 0x36, 0x300000000000000   
+[   55.469180] ibmvscsis: send crq: 0x3000000e, 0x8001009900000036, 0x3   
+[   55.469182] libsrp: srp_iu_put    
+[   55.469184] ibmvscsis: ibmvscsis_send_crq(0x3000000e, 0x8001009900000036, 0x0000000000000003)   
+[   55.469189] ibmvscsis: ibmvcsis_send_crq rc = 0x0   
+[   55.469191] libsrp: srp_iu_put   
+[   55.571992] ibmvscsis: there is an interrupt   
+[   55.572005] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x0, 0x40, 0x2000   
+[   55.572010] libsrp: srp_iu_get   
+[   55.572016] ibmvscsis: process srpiu   
+[   55.572018] ibmvscsis: srpcmd   
+[   55.572021] ibmvscsis: process_srp_iu, iu_entry: c0000000fe810000   
+[   55.572027] ibmvscsis: entering handle_cmd_queue   
+[   55.572030] ibmvscsis: iueflag: 0   
+[   55.572031] ibmvscsis: ibmvscsis_queuecommand    
+[   55.572034] ibmvscsis: inquiry   
+[   55.572040] ibmvscsis: inquiry, unpacked_lun:0   
+[   55.572043] ibmvscsis: inquiry, se_lun:0 unpacked_lun:0   
+[   55.572052] ibmvscsis: found lun  
+[   55.572057] libsrp: srp transfer data   
+[   55.572072] ibmvscsis: send_iu: 0x36 0x1000000e 0xf240000 0x1300000e 0x2000   
+[   55.572078] ibmvscsis: crq pre cooked: 0x1, 0x36, 0x400000000000000   
+[   55.572081] ibmvscsis: send crq: 0x3000000e, 0x8001009900000036, 0x4   
+[   55.572083] libsrp: srp_iu_put   
+[   55.572086] ibmvscsis: ibmvscsis_send_crq(0x3000000e, 0x8001009900000036, 0x0000000000000004)    
+[   55.572097] ibmvscsis: ibmvcsis_send_crq rc = 0x0    
+[   55.572103] libsrp: srp_iu_put   
+[   55.574079] ibmvscsis: there is an interrupt  
+[   55.574086] ibmvscsis: case viosrp mad crq: 0x80, 0x1, 0x0, 0x0, 0x0, 0x40, 0x2000   
+[   55.574087] libsrp: srp_iu_get     
+[   55.574091] ibmvscsis: process srpiu    
+[   55.574092] ibmvscsis: srpcmd  
+[   55.574093] ibmvscsis: process_srp_iu, iu_entry: c0000000fcc20000  
+[   55.574095] ibmvscsis: entering handle_cmd_queue  
+[   55.574096] ibmvscsis: iueflag: 0  
+[   55.574097] ibmvscsis: ibmvscsis_queuecommand  
+[   55.574098] ibmvscsis: tcm_queuecommand  
+[   55.574100] ibmvscsis: srp_data_length: 0, srp_direction:2  
+[   55.574101] ibmvscsis: size of lun:8, lun:   
