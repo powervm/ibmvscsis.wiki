@@ -9,7 +9,7 @@ Configuration files for targetcli
     features = none
 
     # Obviously, this module uses IQN strings as WWNs.
-    wwn_from_cmds = "cat /sys/module/ibmvscsis/drivers/vio\:ibmvscsis/3000000c/devspec"
+    wwn_from_cmds = "cat /sys/module/ibmvscsis/drivers/vio\:ibmvscsis/*/devspec"
     wwn_from_cmds_filter = "sed 's/^[^0-9]*//g'"
 
     # This is default too
