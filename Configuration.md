@@ -1,3 +1,15 @@
+NOTE
+----
+In order for this driver to work you need to pick up:
+
+https://git.kernel.org/cgit/linux/kernel/git/nab/target-pending.git/commit/?id=15ce22fa491aa3bab7acd89ac40a9fc27aeed915
+
+And also:
+
+Nic's patch from this thread:
+
+http://permalink.gmane.org/gmane.linux.scsi.target.devel/12707
+
 Configuration files for targetcli
 ----
 /var/target/fabric/ibmvscsis.spec
